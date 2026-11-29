@@ -1,0 +1,19 @@
+{
+  "name": "sports-ayurveda-meet-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data collection app for Sports Ayurveda teams at sports meets",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node dev/server.js",
+    "test": "node dev/test.js && node dev/script-unit.js && node dev/test-script.js"
+  },
+  "dependencies": {
+    "google-auth-library": "^9.15.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17",
+    "playwright-core": "^1.48.0"
+  }
+}
